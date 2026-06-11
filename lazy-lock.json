@@ -1,5 +1,5 @@
 {
-  "barbar.nvim": { "branch": "master", "commit": "a4bef5b4fc1f064f2f673172252028eae18191c9" },
+  "barbar.nvim": { "branch": "master", "commit": "337ecfadb8bf005050990bf2f624dc4fc828dabd" },
   "betterTerm.nvim": { "branch": "main", "commit": "8111818c82a5ed01a24317f32892ad67765375b2" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
   "clean-diagnostic": { "branch": "main", "commit": "18699b3a95e5470cb5038b65adbc9c10dcf302a3" },
